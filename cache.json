@@ -6,6 +6,56 @@
       "siteUrl": "http://journals.aps.org/",
       "articles": [
         {
+          "id": "http://link.aps.org/doi/10.1103/j34h-jppd",
+          "author": "Pablo De Ruyt, Cecilia Stari, Javier Pulgar, Diego Ramírez, and Cristian Candia",
+          "description": "Author(s): Pablo De Ruyt, Cecilia Stari, Javier Pulgar, Diego Ramírez, and Cristian Candia\nPhysics students lab help-seeking is layered, relying on strong ties to lab partners and instructors consistently, while using weaker cross-group interactions more selectively when they have higher self-efficacy.\n\n[Phys. Rev. Phys. Educ. Res. 22, 020164] Published Tue Dec 01, 2026",
+          "link": "http://link.aps.org/doi/10.1103/j34h-jppd",
+          "publishedOn": "2026-12-01T10:00:00.000Z",
+          "wordCount": null,
+          "title": "Layered structure of advice-seeking across instructor, group, and cross-group ties in undergraduate physics laboratories",
+          "imageUrl": null
+        },
+        {
+          "id": "http://link.aps.org/doi/10.1103/b7tn-5zxw",
+          "author": "Matthew Bousquet, Francois Gygi, and Giulia Galli",
+          "description": "Author(s): Matthew Bousquet, Francois Gygi, and Giulia Galli\nAmorphous indium oxide is a transparent conductor used in displays and thin-film electronics, and a promising photo-anode, yet its atomic-scale structure has been difficult to simulate reliably, and its structural motifs remain unresolved. Here, the authors develop a MACE-based machine-learned interatomic potential trained on first-principles molecular dynamics and generated samples of up to 5120 atoms. After validation against experimental X-ray structure factors, they identified extended chains of edge-sharing polyhedra, likely linked to the high electron mobility of the material, and the presence of O–O peroxide-like bonds with characteristic vibrational signatures. These bonds introduce localized in-gap states near the conduction band minimum, providing intrinsic n-type self-doping and enhanced sub-gap absorption.\n\n[Phys. Rev. Materials 10, 125602] Published Tue Dec 01, 2026",
+          "link": "http://link.aps.org/doi/10.1103/b7tn-5zxw",
+          "publishedOn": "2026-12-01T10:00:00.000Z",
+          "wordCount": null,
+          "title": "Large-scale first-principle simulations of amorphous indium oxide",
+          "imageUrl": null
+        },
+        {
+          "id": "http://link.aps.org/doi/10.1103/mfzh-6ssx",
+          "author": "Yixian Qian, Xin Ma, Wuhong Zhang, Lixiang Chen, and Ebrahim Karimi",
+          "description": "Author(s): Yixian Qian, Xin Ma, Wuhong Zhang, Lixiang Chen, and Ebrahim Karimi\nA new type of knotted light structure can trap and move tiny particles.\n\n[Phys. Rev. Lett. 137, 233802] Published Tue Dec 01, 2026",
+          "link": "http://link.aps.org/doi/10.1103/mfzh-6ssx",
+          "publishedOn": "2026-12-01T10:00:00.000Z",
+          "wordCount": null,
+          "title": "Three-Dimensional Optical Knots from Intensity Caustics",
+          "imageUrl": null
+        },
+        {
+          "id": "http://link.aps.org/doi/10.1103/jjt1-zdlp",
+          "author": "Sebastiano Ariosto, Jérôme Garnier-Brun, Luca Saglietti, and Davide Straziota",
+          "description": "Author(s): Sebastiano Ariosto, Jérôme Garnier-Brun, Luca Saglietti, and Davide Straziota\nA model shows how learning can emerge spontaneously, driven solely by exposure to data.\n\n[Phys. Rev. Lett. 137, 237301] Published Tue Dec 01, 2026",
+          "link": "http://link.aps.org/doi/10.1103/jjt1-zdlp",
+          "publishedOn": "2026-12-01T10:00:00.000Z",
+          "wordCount": null,
+          "title": "Spontaneous and Collective Learning in a Minimal Agent-Environment Model",
+          "imageUrl": null
+        },
+        {
+          "id": "http://link.aps.org/doi/10.1103/knwt-n9qr",
+          "author": "H. Watanabe, K. Hashimoto, W. K. A. Worby, A. Kiyama, L. Kahouadji, O. K. Matar, and Y. Tagawa",
+          "description": "Author(s): H. Watanabe, K. Hashimoto, W. K. A. Worby, A. Kiyama, L. Kahouadji, O. K. Matar, and Y. Tagawa\nThis paper is associated with a poster winner of a 2025 American Physical Society's Division of Fluid Dynamics (DFD) Gallery of Fluid Motion Award for work presented at the DFD Gallery of Fluid Motion. The original poster is available online at the Gallery of Fluid Motion, https://doi.org/10.1103/AP…\n\n[Phys. Rev. Fluids 11, 120508] Published Tue Dec 01, 2026",
+          "link": "http://link.aps.org/doi/10.1103/knwt-n9qr",
+          "publishedOn": "2026-12-01T10:00:00.000Z",
+          "wordCount": null,
+          "title": "Jet coronation: Coexistence of compressible and incompressible dynamics",
+          "imageUrl": null
+        },
+        {
           "id": "http://link.aps.org/doi/10.1103/fckc-3kbv",
           "author": "Zhenghao Luo, Yi Li, Xingyu Zhao, Zihan Xie, Zehua Tian, and Yiheng Lin",
           "description": "Author(s): Zhenghao Luo, Yi Li, Xingyu Zhao, Zihan Xie, Zehua Tian, and Yiheng Lin\nA phenomenon thought for decades to require an unattainable acceleration has been reproduced by modulating the internal clock of a trapped ion.\n\n[Phys. Rev. Lett. 137, 230201] Published Mon Nov 30, 2026",
@@ -278,7 +328,7 @@
         {
           "id": "http://link.aps.org/doi/10.1103/pxrf-bf72",
           "author": "Hyunho Cha and Jungwoo Lee",
-          "description": "Author(s): Hyunho Cha and Jungwoo Lee\nThis work establishes that almost every pure state of a quantum system is uniquely determined by two overlapping reduced density matrices. It has potential applications for quantum state tomography and entanglement certification, where access to global measurements is often limited.\n\n[Phys. Rev. A 114, 052446] Published Tue Nov 24, 2026",
+          "description": "Author(s): Hyunho Cha and Jungwoo Lee\nOptimal quantum state discrimination is studied, assuming two identical copies of an unknown qubit state are available, and an arbitrary joint measurement can be performed. It was found that, among all triples of qubit states with uniform priors, no ensemble yields a higher optimal success probability.\n\n[Phys. Rev. A 114, 052446] Published Tue Nov 24, 2026",
           "link": "http://link.aps.org/doi/10.1103/pxrf-bf72",
           "publishedOn": "2026-11-24T10:00:00.000Z",
           "wordCount": null,
@@ -953,56 +1003,6 @@
           "publishedOn": "2026-11-10T10:00:00.000Z",
           "wordCount": null,
           "title": "Fast computation of Wigner functions of undulator radiation in a multiple-beam-waist configuration",
-          "imageUrl": null
-        },
-        {
-          "id": "http://link.aps.org/doi/10.1103/g32f-j6q2",
-          "author": "Xiaodong Guo, Xiaokang Li, Benoît Fauqué, Alaska Subedi, Lingxiao Zhao, Zengwei Zhu, and Kamran Behnia",
-          "description": "Author(s): Xiaodong Guo, Xiaokang Li, Benoît Fauqué, Alaska Subedi, Lingxiao Zhao, Zengwei Zhu, and Kamran Behnia\nMeasurements on micrometer-scale cadmium samples provide definitive evidence of an unusual charge-transport regime in a 3D metal.\n\n[Phys. Rev. Lett. 137, 206301] Published Mon Nov 09, 2026",
-          "link": "http://link.aps.org/doi/10.1103/g32f-j6q2",
-          "publishedOn": "2026-11-09T10:00:00.000Z",
-          "wordCount": null,
-          "title": "Hydrodynamics of the Viscous Electron Fluid in Cadmium",
-          "imageUrl": null
-        },
-        {
-          "id": "http://link.aps.org/doi/10.1103/j2x1-tlq7",
-          "author": "Kyota Tamano and Keiji Saito",
-          "description": "Author(s): Kyota Tamano and Keiji Saito\nIn homogeneous reversible chemical reactions, a prototypical nonequilibrium phenomenon, entropy-production fluctuations represent a sharper probe of nonequilibrium criticality than entropy-production response to variations in the chemical species concentrations.\n\n[Phys. Rev. Lett. 137, 207101] Published Mon Nov 09, 2026",
-          "link": "http://link.aps.org/doi/10.1103/j2x1-tlq7",
-          "publishedOn": "2026-11-09T10:00:00.000Z",
-          "wordCount": null,
-          "title": "Universal Criticality of Entropy Production in Chemical Reaction Networks",
-          "imageUrl": null
-        },
-        {
-          "id": "http://link.aps.org/doi/10.1103/6m5s-pxyz",
-          "author": "J. R. Reilly, M. Athanasakis-Kaklamanakis, M. Au, L. Nies, A. Ajayakumar, M. Benhatchi, J. Berbalk, C. Bernerd, K. Chrysalidis, C. M. Fajardo Zambrano, P. F. Giesel, R. Heinke, D. Lange, G. Peng, S. Rothe, A. Schmidt, C. Schweiger, and J. Wessolek",
-          "description": "Author(s): J. R. Reilly, M. Athanasakis-Kaklamanakis, M. Au, L. Nies, A. Ajayakumar, M. Benhatchi, J. Berbalk, C. Bernerd, K. Chrysalidis, C. M. Fajardo Zambrano, P. F. Giesel, R. Heinke, D. Lange, G. Peng, S. Rothe, A. Schmidt, C. Schweiger, and J. Wessolek\nThe delivery of radioactive ion beams of refractory elements using the ISOL method remains challenging, limiting access to isotopes for nuclear-structure studies. We demonstrate a method to overcome this limitation using in-trap β− decay in the ISCOOL radiofrequency quadrupole trap at CERN-ISOLDE. Radioactive parent ions are confined in helium buffer gas, where their decay products can be slowed, captured and extracted as an ion beam. Using 97,98Rb and 98Sr, we produce 97,98Sr and 98Y, monitoring their populations as a function of trapping time with the ISOLTRAP multi-reflection time-of-flight mass spectrometer. Fits to Bateman decay equations reproduce the known half-lives, validating the method and demonstrating daughter-beam efficiencies of approximately 1% relative to the initial parent intensity. We report the first delivery of a singly charged atomic 98Y beam at ISOLDE. This approach requires no modification to the existing target or ion source and opens new opportunities to study refractory isotopes that are otherwise difficult to extract.\n\n[Phys. Rev. C 114, 054311] Published Mon Nov 09, 2026",
-          "link": "http://link.aps.org/doi/10.1103/6m5s-pxyz",
-          "publishedOn": "2026-11-09T10:00:00.000Z",
-          "wordCount": null,
-          "title": "Delivery of refractory radioactive ion beams via in-trap decay at ISOLDE",
-          "imageUrl": null
-        },
-        {
-          "id": "http://link.aps.org/doi/10.1103/s5v2-2l45",
-          "author": "Yiwei Liang, Biao Wan, and Huiyang Gou",
-          "description": "Author(s): Yiwei Liang, Biao Wan, and Huiyang Gou\nHere, the authors show that compression drives an anomalous metal–semiconductor–metal transition in the electride Ca2N. Initial compression localizes the extended interstitial anionic electrons, opening a band gap. Further compression induces rehybridization between the localized interstitial states and Ca d orbitals, restoring metallicity. These findings provide a unified framework linking interstitial electron behavior to electronic phase transitions in electrides.\n\n[Phys. Rev. B 114, 274105] Published Mon Nov 09, 2026",
-          "link": "http://link.aps.org/doi/10.1103/s5v2-2l45",
-          "publishedOn": "2026-11-09T10:00:00.000Z",
-          "wordCount": null,
-          "title": "Pressure-driven metal-semiconductor-metal transition in ${\\mathrm{Ca}}_{2}\\mathrm{N}$: Localization and hybridization of interstitial electrons",
-          "imageUrl": null
-        },
-        {
-          "id": "http://link.aps.org/doi/10.1103/m8xs-pf34",
-          "author": "Dexin Yang, Yulin Peng, and Michael A. Carpenter",
-          "description": "Author(s): Dexin Yang, Yulin Peng, and Michael A. Carpenter\nHere, the authors combine resonant ultrasound spectroscopy (RUS), thermal and dielectric measurements, and strain analysis to reveal a rich sequence of ferroelastic and isosymmetric structural instabilities associated with octahedral tilting and the orientational ordering and dynamics of FA+ cations in formamidinium lead bromide (FAPbBr3). Acoustic loss reveals mobile ferroelastic domain walls and their sensitivity to thermal history, while the possibility of local polarity within these walls remains an open question.\n\n[Phys. Rev. B 114, 274106] Published Mon Nov 09, 2026",
-          "link": "http://link.aps.org/doi/10.1103/m8xs-pf34",
-          "publishedOn": "2026-11-09T10:00:00.000Z",
-          "wordCount": null,
-          "title": "Elastic, anelastic, and dielectric relaxations associated with the sequence of ferroelastic and isosymmetric phase transitions in the formamidinium lead halide perovskite $\\mathrm{CH}{(\\mathrm{N}{\\mathrm{H}}_{2})}_{2}\\mathrm{PbB}{\\mathrm{r}}_{3}$",
           "imageUrl": null
         }
       ]
