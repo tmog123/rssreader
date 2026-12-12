@@ -1,10 +1,36 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-    <id>urn:2026-12-11T13:15:06.703Z</id>
+    <id>urn:2026-12-12T13:21:16.418Z</id>
     <title>osmos::feed</title>
-    <updated>2026-12-11T13:15:06.703Z</updated>
+    <updated>2026-12-12T13:21:16.418Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="index.html"/>
+    <entry>
+        <title type="html"><![CDATA[Understanding the Complexity of Frequency and Phase Angle Fluctuations in Power Grids]]></title>
+        <id>http://link.aps.org/doi/10.1103/w42m-gb7l</id>
+        <link href="http://link.aps.org/doi/10.1103/w42m-gb7l"/>
+        <updated>2026-12-11T10:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Author(s): Alessandro Lonardi, Jacques M. Maritz, Leonardo Rydin Gorjão, and Christian Beck
+Statistical physics-based models validated against nearly one billion measurements from Great Britain and South Africa accurately capture complex frequency and phase-angle distributions across contrasting national power grids.
+
+[PRX Energy 5, 043011] Published Fri Dec 11, 2026]]></summary>
+        <author>
+            <name>Alessandro Lonardi, Jacques M. Maritz, Leonardo Rydin Gorjão, and Christian Beck</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Narrow-line magneto-optical trap for titanium atoms]]></title>
+        <id>http://link.aps.org/doi/10.1103/ldyw-yp7x</id>
+        <link href="http://link.aps.org/doi/10.1103/ldyw-yp7x"/>
+        <updated>2026-12-11T10:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Author(s): Rowan Duim, Scott Eustice, Jackson Schrott, Hiromitsu Sawaoka, and Dan M. Stamper-Kurn
+The authors realize a narrowline magneto-optical trap for bosonic titanium isotopes on a 1040-nm transition, cooling the gas to microkelvin temperatures while polarizing over 98% of the atoms into the stretched spin state. Using this ultracold gas, they further characterize the narrowline transition by measuring its excited-state lifetime, natural linewidth, and isotope shifts.
+
+[Phys. Rev. A 114, 063110] Published Fri Dec 11, 2026]]></summary>
+        <author>
+            <name>Rowan Duim, Scott Eustice, Jackson Schrott, Hiromitsu Sawaoka, and Dan M. Stamper-Kurn</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Nanoscale Electroviscous Lift Force]]></title>
         <id>http://link.aps.org/doi/10.1103/chpr-nmhf</id>
@@ -1285,32 +1311,6 @@ Systemic changes in student responses to pretests consistent with AI use suggest
 [Phys. Rev. Phys. Educ. Res. 22, 020161] Published Thu Nov 19, 2026]]></summary>
         <author>
             <name>David P. Smith, Paula R. L. Heron, and Peter S. Shaffer</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Gamma-Ray Pulsar Discovery Using a Lattice-Based Method]]></title>
-        <id>http://link.aps.org/doi/10.1103/vlt2-xzgk</id>
-        <link href="http://link.aps.org/doi/10.1103/vlt2-xzgk"/>
-        <updated>2026-11-19T10:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Author(s): Daniel Pook-Kolb, Dotan Gazith, Colin J. Clark, Erik Agrell, Barak Zackay, and Bruce Allen
-Researchers using a cryptography-based method have identified a previously unknown pulsar from sparse data.
-
-[Phys. Rev. Lett. 137, 211201] Published Thu Nov 19, 2026]]></summary>
-        <author>
-            <name>Daniel Pook-Kolb, Dotan Gazith, Colin J. Clark, Erik Agrell, Barak Zackay, and Bruce Allen</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Topological Multicomponent Superconductivity with Sizable $s$-Wave Admixture in Twisted Bilayer Cuprates]]></title>
-        <id>http://link.aps.org/doi/10.1103/6cyn-zbpm</id>
-        <link href="http://link.aps.org/doi/10.1103/6cyn-zbpm"/>
-        <updated>2026-11-19T10:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Author(s): Yu-Hang Li, Congjun Wu, and Wang Yang
-An investigation of three-component superconductivity in twisted bilayer cuprates shows that s-wave pairing does not preclude chiral topological superconductivity.
-
-[Phys. Rev. Lett. 137, 216001] Published Thu Nov 19, 2026]]></summary>
-        <author>
-            <name>Yu-Hang Li, Congjun Wu, and Wang Yang</name>
         </author>
     </entry>
 </feed>
