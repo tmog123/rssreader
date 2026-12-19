@@ -1,10 +1,167 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-    <id>urn:2026-12-18T03:39:06.620Z</id>
+    <id>urn:2026-12-19T03:34:43.689Z</id>
     <title>osmos::feed</title>
-    <updated>2026-12-18T03:39:06.620Z</updated>
+    <updated>2026-12-19T03:34:43.689Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="index.html"/>
+    <entry>
+        <title type="html"><![CDATA[Nuclear Charge Radius of $^{9}\mathrm{Be}$ from Muonic Atom Spectroscopy Using a Microcalorimeter]]></title>
+        <id>http://link.aps.org/doi/10.1103/l26q-678g</id>
+        <link href="http://link.aps.org/doi/10.1103/l26q-678g"/>
+        <updated>2026-12-18T10:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Author(s): Ofir Eizenberg et al.
+Researchers have made the most precise measurement to date of the size of a nucleus in a difficult-to-measure region of the periodic table.
+
+[Phys. Rev. Lett. 137, 253001] Published Fri Dec 18, 2026]]></summary>
+        <author>
+            <name>Ofir Eizenberg &lt;em&gt;et al.&lt;/em&gt;</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Motion of tracer particles in turbulent superfluid $^{4}\mathrm{He}$ down to the zero-temperature limit]]></title>
+        <id>http://link.aps.org/doi/10.1103/779h-zx2v</id>
+        <link href="http://link.aps.org/doi/10.1103/779h-zx2v"/>
+        <updated>2026-12-18T10:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Author(s): C. O. Goodwin, M. J. Doyle, J. A. Hay, I. Skachko, W. Guo, P. M. Walmsley, and A. I. Golov
+Turbulence in superfluids arises from tangles of quantized vortex lines with unique dynamics. The study of such vortices, through their effect on the motion of micron-scale tracer particles, has been well documented in superfluid helium at temperatures in excess of 1 kelvin. However, the zero-temperature limit where the unhindered dynamics of vortices is manifest, has thus far been out of reach of experiment. We present the first results of an experiment designed to probe particle-vortex interactions down to 0.14 kelvin, into the regime where the viscous drag on vortices becomes vanishingly small.
+
+[Phys. Rev. Fluids 11, 124904] Published Fri Dec 18, 2026]]></summary>
+        <author>
+            <name>C. O. Goodwin, M. J. Doyle, J. A. Hay, I. Skachko, W. Guo, P. M. Walmsley, and A. I. Golov</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Anisotropic magnetoelastic coupling in the quasi-two-dimensional Ising magnet ${\mathrm{Li}}_{2}{\mathrm{FeSiO}}_{4}$ and thermodynamic signature of low-energy orbital excitations]]></title>
+        <id>http://link.aps.org/doi/10.1103/zc7m-c9h2</id>
+        <link href="http://link.aps.org/doi/10.1103/zc7m-c9h2"/>
+        <updated>2026-12-18T10:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Author(s): W. Hergett, K. Ackermann, S. Spachmann, M. Jonak, M. Abdel-Hafiez, H. Shahed, M. Merz, M. W. Haverkort, and R. Klingeler
+Orbital physics is key to understanding and tuning transition metal compounds, yet disentangling it from spin and lattice degrees of freedom remains challenging. Here, the authors isolate the orbital contribution to thermal expansion and heat capacity of the two-dimensional Ising-like magnet Li2FeSiO4. The resulting orbital excitation gap and its pressure dependence agree excellently with density functional theory calculations, which also explain the origin of the Ising-like anisotropy. Moreover, the uniaxial-pressure dependences are experimentally derived and reveal distinct origins of long- and short-range magnetic order.
+
+[Phys. Rev. B 114, 314420] Published Fri Dec 18, 2026]]></summary>
+        <author>
+            <name>W. Hergett, K. Ackermann, S. Spachmann, M. Jonak, M. Abdel-Hafiez, H. Shahed, M. Merz, M. W. Haverkort, and R. Klingeler</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Scalable test of genuine multipartite entanglement via partially randomized measurements]]></title>
+        <id>http://link.aps.org/doi/10.1103/22zy-djkk</id>
+        <link href="http://link.aps.org/doi/10.1103/22zy-djkk"/>
+        <updated>2026-12-18T10:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Author(s): Jan Wójcik, Paweł Chrabkowski, and Wiesław Laskowski
+Verifying genuine multipartite entanglement in large quantum systems can require a number of measurements that grows exponentially with the system size. The authors introduce a more efficient approach based on partially randomized measurements in local measurement planes. They derive separability bounds that are independent of the number of qubits, so the number of measurements required does not depend explicitly on the system size. As a demonstration, they use the method to certify genuine multipartite entanglement in a ten-qubit system.
+
+[Phys. Rev. A 114, 062443] Published Fri Dec 18, 2026]]></summary>
+        <author>
+            <name>Jan Wójcik, Paweł Chrabkowski, and Wiesław Laskowski</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Generalizing Abell-Tersoff bond-order potential with explicit high-order correlations for robust extrapolation of potential energy surfaces]]></title>
+        <id>http://link.aps.org/doi/10.1103/b69g-s85b</id>
+        <link href="http://link.aps.org/doi/10.1103/b69g-s85b"/>
+        <updated>2026-12-17T10:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Author(s): Ikuma Kohata
+Machine-learning interatomic potentials provide flexible approximations of the complex energy landscapes governing atomic interactions, but their predictions can become unreliable beyond the conditions represented in their training data. This work presents a systematic approach to extending the functional form of the Abell–Tersoff bond-order potential, a class of parametric interatomic potentials, by incorporating explicit higher-order correlations among neighboring atoms. The resulting model predicts material properties under high-temperature and high-pressure conditions absent from the training data more accurately than purely nonparametric interatomic potentials. These results demonstrate that parametric constraints can enhance extrapolation robustness of interatomic potentials without sacrificing interpolation accuracy, enabling more reliable atomistic simulations with limited training data.
+
+[Phys. Rev. Materials 10, 123806] Published Thu Dec 17, 2026]]></summary>
+        <author>
+            <name>Ikuma Kohata</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Observation of Pair Production of Longitudinally Polarized $Z$ Bosons in Four-Lepton Final State with the ATLAS Detector]]></title>
+        <id>http://link.aps.org/doi/10.1103/sbzy-wrhr</id>
+        <link href="http://link.aps.org/doi/10.1103/sbzy-wrhr"/>
+        <updated>2026-12-17T10:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Author(s): G. Aad et al. (ATLAS Collaboration)
+New results from the ATLAS experiment test the theory of electroweak symmetry breaking.
+
+[Phys. Rev. Lett. 137, 251802] Published Thu Dec 17, 2026]]></summary>
+        <author>
+            <name>G. Aad &lt;em&gt;et al.&lt;/em&gt; (ATLAS Collaboration)</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Anomalous Evolution of Binding Energies Revealed and Explained by Direct Mass Measurements at the $N=126$ Shell Closure below $^{208}\mathrm{Pb}$]]></title>
+        <id>http://link.aps.org/doi/10.1103/nfpy-9zjc</id>
+        <link href="http://link.aps.org/doi/10.1103/nfpy-9zjc"/>
+        <updated>2026-12-17T10:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Author(s): Daler Amanbayev et al.
+New mass measurements of heavy, neutron-rich nuclei uncover surprising anomalies in binding energies.
+
+[Phys. Rev. Lett. 137, 252501] Published Thu Dec 17, 2026]]></summary>
+        <author>
+            <name>Daler Amanbayev &lt;em&gt;et al.&lt;/em&gt;</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[AI-Accelerated Metallized $σ$-Bonding Screening for Discovering Phonon-Mediated Superconductors]]></title>
+        <id>http://link.aps.org/doi/10.1103/3ks4-64cq</id>
+        <link href="http://link.aps.org/doi/10.1103/3ks4-64cq"/>
+        <updated>2026-12-17T10:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Author(s): Zechen Tang, Wen-Han Dong, Baochun Wu, Jian-Feng Zhang, Yuxiang Wang, Yang Li, Honggeng Tao, Qiyu Zeng, Chong Wang, Chen Si, Zhong-Yi Lu, Wenhui Duan, Tao Xiang, and Yong Xu
+The σ-bonding density of states serves as a new electronic-structure descriptor, making AI-driven screening for high-temperature superconductors more reliable.
+
+[Phys. Rev. Lett. 137, 256403] Published Thu Dec 17, 2026]]></summary>
+        <author>
+            <name>Zechen Tang, Wen-Han Dong, Baochun Wu, Jian-Feng Zhang, Yuxiang Wang, Yang Li, Honggeng Tao, Qiyu Zeng, Chong Wang, Chen Si, Zhong-Yi Lu, Wenhui Duan, Tao Xiang, and Yong Xu</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Photonic Antiferromagnetic Quantum Anomalous Hall Effect with Switchable Chirality of Edge States]]></title>
+        <id>http://link.aps.org/doi/10.1103/s94v-jrg3</id>
+        <link href="http://link.aps.org/doi/10.1103/s94v-jrg3"/>
+        <updated>2026-12-17T10:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Author(s): Yan-Chen Zhou, Hua-Shan Lai, Ya Yu, Yan-Feng Chen, and Cheng He
+Tuning crystalline symmetries in a 2D magneto-optical photonic crystal yields a photonic antiferromagnetic quantum anomalous Hall phase, whose edge-state chirality can be switched without reversing the magnetic field.
+
+[Phys. Rev. Lett. 137, 256603] Published Thu Dec 17, 2026]]></summary>
+        <author>
+            <name>Yan-Chen Zhou, Hua-Shan Lai, Ya Yu, Yan-Feng Chen, and Cheng He</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Dynamics of O(2) excitations in a nonreciprocal medium]]></title>
+        <id>http://link.aps.org/doi/10.1103/vw25-8bxc</id>
+        <link href="http://link.aps.org/doi/10.1103/vw25-8bxc"/>
+        <updated>2026-12-17T10:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Author(s): Ylann Rouzaire, Daniel J. G. Pearce, Ignacio Pagonabarraga, and Demian Levis
+Using a continuum theory of the XY model, the authors study how excitations propagate in a nonreciprocal medium. They show that excitations obey a generalized Burgers equation and that strong nonreciprocity can overcome topological protection, letting the system reach its ground state.
+#AdvancingField #Interdisciplinary
+
+[Phys. Rev. E 114, 065419] Published Thu Dec 17, 2026]]></summary>
+        <author>
+            <name>Ylann Rouzaire, Daniel J. G. Pearce, Ignacio Pagonabarraga, and Demian Levis</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Evaluating the structural basis for polar altermagnet candidate ${\mathrm{Ca}}_{3}{(\mathrm{Ru}\text{,}\mathrm{Ti})}_{2}{\mathrm{O}}_{7}$]]></title>
+        <id>http://link.aps.org/doi/10.1103/nb59-vxyy</id>
+        <link href="http://link.aps.org/doi/10.1103/nb59-vxyy"/>
+        <updated>2026-12-17T10:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Author(s): Akash Saha, Yihuang Xiong, Vladimir A. Stoica, Subin Mali, Aaron Pearre, Saugata Sarker, Huaiyu Wang, Yufei Zhao, Evguenia Karapetrova, Yu Wang, Jadupati Nag, Zachary W. Hazenstab, Seng Huat Lee, Long-Qing Chen, Geoffroy Hautier, Binghai Yan, Zhiqiang Mao, and Venkatraman Gopalan
+Polar altermagnets offer a promising platform for tunable multiferroicity, enabling electric field or strain control of momentum-dependent spin splitting without reorienting the Néel vector. Recent theoretical studies have identified numerous candidate altermagnets, often driven by subtle structural distortions. Here, the authors use synchrotron x-ray diffraction to investigate such a theoretically predicted structural transition in Ca3(Ru,Ti)2O7. Although the anticipated diffraction signatures of the predicted phase are absent, quantitative diffraction simulations constrain the symmetry-breaking distortion amplitude, challenging the theoretical predictions and demonstrating the broader value of null diffraction results in probing emergent quantum phases.
+
+[Phys. Rev. B 114, 334106] Published Thu Dec 17, 2026]]></summary>
+        <author>
+            <name>Akash Saha, Yihuang Xiong, Vladimir A. Stoica, Subin Mali, Aaron Pearre, Saugata Sarker, Huaiyu Wang, Yufei Zhao, Evguenia Karapetrova, Yu Wang, Jadupati Nag, Zachary W. Hazenstab, Seng Huat Lee, Long-Qing Chen, Geoffroy Hautier, Binghai Yan, Zhiqiang Mao, and Venkatraman Gopalan</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Opposite-mirror-parity scattering as the origin of superconductivity in strained bilayer nickelates]]></title>
+        <id>http://link.aps.org/doi/10.1103/vpms-wrpg</id>
+        <link href="http://link.aps.org/doi/10.1103/vpms-wrpg"/>
+        <updated>2026-12-17T10:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Author(s): Congcong Le, Jun Zhan, Xianxin Wu, and Jiangping Hu
+The pairing mechanism of high-Tc bilayer nickelates remains unclear. Here, the authors identify opposite-mirror-parity scattering as a symmetry-enforced mechanism governing superconductivity and magnetic order. When the dz2 bonding band becomes incipient or crosses the Fermi level, two competing spin-density-wave fluctuations cooperatively enhance interlayer pairing, stabilizing s±-wave superconductivity. This mechanism explains observed superconducting domes in bulk and thin film systems and provides a unified framework for understanding correlated states in bilayer nickelates, which can be naturally generalized to multilayer nickelates.
+
+[Phys. Rev. B 114, 334509] Published Thu Dec 17, 2026]]></summary>
+        <author>
+            <name>Congcong Le, Jun Zhan, Xianxin Wu, and Jiangping Hu</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Self-Organization of Invasive Breast Cancer Driven by the Interplay of Active and Passive Nematic Dynamics]]></title>
         <id>http://link.aps.org/doi/10.1103/z8gf-q6rh</id>
@@ -1152,165 +1309,6 @@ Full-shell superconductor-semiconductor nanowires behave as synthetic vortices. 
 [Phys. Rev. B 114, L260508] Published Mon Nov 30, 2026]]></summary>
         <author>
             <name>Carlos Payá, Ángel Ibabe, Mario Gómez, Thomas Kanne, Jesper Nygård, Ramón Aguado, Pablo San-Jose, Eduardo J. H. Lee, and Elsa Prada</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Wigner solid or Anderson solid: Two-dimensional electrons in strong disorder]]></title>
-        <id>http://link.aps.org/doi/10.1103/wwq3-37r5</id>
-        <link href="http://link.aps.org/doi/10.1103/wwq3-37r5"/>
-        <updated>2026-11-30T10:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Author(s): Aryaman Babbar, Zi-Jian Li, and Sankar Das Sarma
-Recent experiments on two-dimensional disordered electron systems have claimed the observation of a Wigner solid, but could the observed insulating states instead arise from disorder-induced electron localization? Here, the authors investigate this question by comparing theoretical criteria for Wigner crystallization and Anderson localization with recent scanning tunneling microscopy and transport measurements in bilayer MoSe2. They find that disorder-induced electron localization provides a more consistent explanation of the experimental observations, challenging the interpretation of the insulating state as a Wigner solid.
-
-[Phys. Rev. B 114, L291110] Published Mon Nov 30, 2026]]></summary>
-        <author>
-            <name>Aryaman Babbar, Zi-Jian Li, and Sankar Das Sarma</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Interaction-resilient scalable fluxonium architecture with all-microwave gates]]></title>
-        <id>http://link.aps.org/doi/10.1103/llqz-9xtb</id>
-        <link href="http://link.aps.org/doi/10.1103/llqz-9xtb"/>
-        <updated>2026-11-30T10:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Author(s): Andrei A. Kugut, Grigoriy S. Mazhorin, and Ilya A. Simakov
-Fluxonium qubits are attractive for large quantum processors with all-microwave gates, but fixed couplings create parasitic interactions that extend beyond nearest neighbors. The authors design a square-grid fluxonium architecture in which frequency allocation, differential qubits, and passive coupling elements suppress these interactions, and additionally enable a native three-qubit CZZ gate. These principles, elucidated by virtual-transition diagrams, can guide the design of larger fluxonium processors and faster error-correction cycles.
-
-[Phys. Rev. Applied 26, 054070] Published Mon Nov 30, 2026]]></summary>
-        <author>
-            <name>Andrei A. Kugut, Grigoriy S. Mazhorin, and Ilya A. Simakov</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Temporal-mode engineering of microwave photons for mode-selective quantum state transfer]]></title>
-        <id>http://link.aps.org/doi/10.1103/wdgy-txz7</id>
-        <link href="http://link.aps.org/doi/10.1103/wdgy-txz7"/>
-        <updated>2026-11-30T10:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Author(s): Keika Sunada, Takeaki Miyamura, Kohei Matsuura, Zhiling Wang, Jesper Ilves, Shingo Kono, and Yasunobu Nakamura
-Quantum communication using itinerant microwave photons between distant superconducting qubits has been studied to realize distributed quantum information processing. To enhance information capacity and fault tolerance, one could encode a large quantity of quantum information using temporal modes of these photons. The authors generate single microwave photons in four orthogonal temporal modes and verify their mode-selective absorption using fixed-frequency transmon qubits. Importantly, photons rejected by a given receiver can remain mutually orthogonal, enabling selective absorption at a subsequent receiver in a multinode architecture.
-
-[Phys. Rev. Applied 26, 054079] Published Mon Nov 30, 2026]]></summary>
-        <author>
-            <name>Keika Sunada, Takeaki Miyamura, Kohei Matsuura, Zhiling Wang, Jesper Ilves, Shingo Kono, and Yasunobu Nakamura</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Propelling Catalytic Structures Using Active Biomolecular Condensates]]></title>
-        <id>http://link.aps.org/doi/10.1103/3gm1-qjh3</id>
-        <link href="http://link.aps.org/doi/10.1103/3gm1-qjh3"/>
-        <updated>2026-11-25T10:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Author(s): Benjamin Sorkin and Ned S. Wingreen
-Active biomolecular condensates are shown to enable the self-propulsion of micron-sized objects in otherwise homogeneous, isotropic, and autonomous environments, offering a complementary, motor-free route to biological transport.
-
-[Phys. Rev. X 16, 041056] Published Wed Nov 25, 2026]]></summary>
-        <author>
-            <name>Benjamin Sorkin and Ned S. Wingreen</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Two-dimensional stealthy hyperuniform polycrystalline disk packings]]></title>
-        <id>http://link.aps.org/doi/10.1103/cnxy-sny4</id>
-        <link href="http://link.aps.org/doi/10.1103/cnxy-sny4"/>
-        <updated>2026-11-25T10:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Author(s): Carlo Vanoni, Paul J. Steinhardt, and Salvatore Torquato
-Polycrystals normally break hyperuniformity: randomly sized and oriented grains create long-wavelength density fluctuations. Here, the authors use collective-coordinate optimization to build two-dimensional disk packings that are polycrystalline yet ultradense, stealthy, and hyperuniform. Compared with dense, nonhyperuniform polycrystalline packings produced by standard compression algorithms, their packings show a distinctive grain-size distribution reflecting long-range grain correlations, perfect transparency to electromagnetic waves at small wave vectors, and enhanced diffusion spreadability. Although unlikely to form naturally, they could be realized through nanolithography or 3D printing as optical and transport metamaterials.
-
-[Phys. Rev. Materials 10, 115602] Published Wed Nov 25, 2026]]></summary>
-        <author>
-            <name>Carlo Vanoni, Paul J. Steinhardt, and Salvatore Torquato</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Efficient Integrated Quantum Memory Based on a Waveguide Cavity]]></title>
-        <id>http://link.aps.org/doi/10.1103/28st-q915</id>
-        <link href="http://link.aps.org/doi/10.1103/28st-q915"/>
-        <updated>2026-11-25T10:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Author(s): Pei-Xi Liu, Yi-Xin Xiao, Tian-Xiang Zhu, Zhe-Kai You, Zong-Quan Zhou, Chuan-Feng Li, and Guang-Can Guo
-A new solid-state quantum memory combines multiple innovations to more efficiently store and retrieve photons.
-
-[Phys. Rev. Lett. 137, 220801] Published Wed Nov 25, 2026]]></summary>
-        <author>
-            <name>Pei-Xi Liu, Yi-Xin Xiao, Tian-Xiang Zhu, Zhe-Kai You, Zong-Quan Zhou, Chuan-Feng Li, and Guang-Can Guo</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Kinetic Pathway for Electron Energization during Strong Guide-Field Magnetic Reconnection]]></title>
-        <id>http://link.aps.org/doi/10.1103/w5l7-jc9r</id>
-        <link href="http://link.aps.org/doi/10.1103/w5l7-jc9r"/>
-        <updated>2026-11-25T10:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Author(s): Sonu Yadav, Thomas Rood, Earl Scime, Peiyun Shi, Jongsoo Yoo, and Gregory G. Howes
-A new experiment decodes the small-scale physical processes responsible for large-scale, cosmic manifestations of magnetic reconnection.
-
-[Phys. Rev. Lett. 137, 225103] Published Wed Nov 25, 2026]]></summary>
-        <author>
-            <name>Sonu Yadav, Thomas Rood, Earl Scime, Peiyun Shi, Jongsoo Yoo, and Gregory G. Howes</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Emergence of Topological Bound States in the Continuum via Stacking Trivial Bulks with Double Mirror Symmetry]]></title>
-        <id>http://link.aps.org/doi/10.1103/mgyb-8xym</id>
-        <link href="http://link.aps.org/doi/10.1103/mgyb-8xym"/>
-        <updated>2026-11-25T10:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Author(s): Chaohua Wu, Zhenxing Cui, Xuewei Zhang, Zuohong Wang, Mou Yan, and Gang Chen
-A surprisingly simple, symmetry-based trick perfectly traps waves without any energy leakage by cleverly stacking ordinary acoustic materials.
-
-[Phys. Rev. Lett. 137, 226601] Published Wed Nov 25, 2026]]></summary>
-        <author>
-            <name>Chaohua Wu, Zhenxing Cui, Xuewei Zhang, Zuohong Wang, Mou Yan, and Gang Chen</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Liquid crystal ground states on hyperbolic cones]]></title>
-        <id>http://link.aps.org/doi/10.1103/mc5q-m9wm</id>
-        <link href="http://link.aps.org/doi/10.1103/mc5q-m9wm"/>
-        <updated>2026-11-25T10:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Author(s): Cheng Long and David R. Nelson
-Liquid crystal phases confined on a curved surface show sophisticated behaviors due to the coupling between the liquid crystal order parameter and the surface geometry. The authors study this for conical shapes, and compare conventional cones with hyperbolic cones that have negative curvature at their apex.
-#AdvancingField #WellStructured
-
-[Phys. Rev. E 114, 055425] Published Wed Nov 25, 2026]]></summary>
-        <author>
-            <name>Cheng Long and David R. Nelson</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Exponential growth of turbulent cross helicity in shear-flow-driven turbulence]]></title>
-        <id>http://link.aps.org/doi/10.1103/7cpx-3z6h</id>
-        <link href="http://link.aps.org/doi/10.1103/7cpx-3z6h"/>
-        <updated>2026-11-25T10:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Author(s): B. Tripathi, A. E. Fraser, P. W. Terry, E. G. Zweibel, M. J. Pueschel, and A. M. Beloborodov
-Combining analytic theory with three-dimensional simulations, in this Letter the authors study cross helicity in sheared magnetohydrodynamic turbulence. They show that, rather than decaying, cross helicity grows exponentially through a cross-helical shear instability driven by inhomogeneous turbulent stresses.
-#AdvancingField #TechnicalAdvancement
-
-[Phys. Rev. E 114, L053203] Published Wed Nov 25, 2026]]></summary>
-        <author>
-            <name>B. Tripathi, A. E. Fraser, P. W. Terry, E. G. Zweibel, M. J. Pueschel, and A. M. Beloborodov</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Generation of a polarized pair-photon fireball via a laser-driven nonlinear-linear QED cascade]]></title>
-        <id>http://link.aps.org/doi/10.1103/xvmh-mcg7</id>
-        <link href="http://link.aps.org/doi/10.1103/xvmh-mcg7"/>
-        <updated>2026-11-25T10:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Author(s): Zhen-Ke Dou, Qian Zhao, Feng Wan, Chong Lv, Bing Guo, and Jian-Xing Li
-Relativistic pair-photon fireballs play a central role in high-energy astrophysics, yet generating a polarized overdense fireball in the laboratory remains a daunting challenge. To achieve this, the authors propose a method using currently available lasers that combines nonlinear and linear quantum electrodynamic processes, which dramatically lowers the required laser intensity threshold.
-#AdvancingField #ClearMotivation
-
-[Phys. Rev. E 114, L053204] Published Wed Nov 25, 2026]]></summary>
-        <author>
-            <name>Zhen-Ke Dou, Qian Zhao, Feng Wan, Chong Lv, Bing Guo, and Jian-Xing Li</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Are Pulsar Timing Array Measurements Sensitive to Gravitational Wave Non-Gaussianities?]]></title>
-        <id>http://link.aps.org/doi/10.1103/kcr9-nbjk</id>
-        <link href="http://link.aps.org/doi/10.1103/kcr9-nbjk"/>
-        <updated>2026-11-24T10:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Author(s): Chiara Cecchini, Jonas El Gammal, Gabriele Franciolini, and Mauro Pieroni
-One promising test fails to distinguish between signals from supermassive black holes and those from primordial gravitational fluctuations.
-
-[Phys. Rev. Lett. 137, 221401] Published Tue Nov 24, 2026]]></summary>
-        <author>
-            <name>Chiara Cecchini, Jonas El Gammal, Gabriele Franciolini, and Mauro Pieroni</name>
         </author>
     </entry>
 </feed>
