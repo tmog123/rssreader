@@ -6,6 +6,26 @@
       "siteUrl": "http://journals.aps.org/",
       "articles": [
         {
+          "id": "http://link.aps.org/doi/10.1103/tq6k-wy73",
+          "author": "Wolfgang Simeth, Connor A. Occhialini, Michael E. Ziebel, Nethmi W. Hewage, Sabrina J. Li, Daniel M. Pajerowski, Taehun Kim, Ben Zager, Jonathan Pelliciari, Kipton Barros, Daniel A. Rehn, Abhay N. Pasupathy, Valentina Bisogni, Xavier Roy, and Allen Scheie",
+          "description": "Author(s): Wolfgang Simeth, Connor A. Occhialini, Michael E. Ziebel, Nethmi W. Hewage, Sabrina J. Li, Daniel M. Pajerowski, Taehun Kim, Ben Zager, Jonathan Pelliciari, Kipton Barros, Daniel A. Rehn, Abhay N. Pasupathy, Valentina Bisogni, Xavier Roy, and Allen Scheie\nA combination of neutron and x-ray spectroscopy reveals the ground states, magnons, and Hamiltonians of crystal electric fields of CeSiI, the first van-der-Waals heavy-fermion superconductor.\n\n[Phys. Rev. Lett. 137, 266503] Published Thu Dec 24, 2026",
+          "link": "http://link.aps.org/doi/10.1103/tq6k-wy73",
+          "publishedOn": "2026-12-24T10:00:00.000Z",
+          "wordCount": null,
+          "title": "Magnetic Order, Magnons, and Crystal Fields in van der Waals CeSiI",
+          "imageUrl": null
+        },
+        {
+          "id": "http://link.aps.org/doi/10.1103/1zqm-q1gf",
+          "author": "Jin-Fu Chen (陈劲夫), Mengyao Hu (胡梦瑶), and Jordi Tura",
+          "description": "Author(s): Jin-Fu Chen (陈劲夫), Mengyao Hu (胡梦瑶), and Jordi Tura\nUsing collective measurements of single-particle averages and pair correlations, the authors construct Bell inequalities that test for nonclassical correlations across large quantum systems without needing full access to every individual particle. They use fast classical algorithms and semidefinite programming bounds with analytical limits to make it easier to certify quantum correlations in noisy many-body systems.\n\n[Phys. Rev. A 114, 062456] Published Thu Dec 24, 2026",
+          "link": "http://link.aps.org/doi/10.1103/1zqm-q1gf",
+          "publishedOn": "2026-12-24T10:00:00.000Z",
+          "wordCount": null,
+          "title": "Optimizing and certifying multipartite permutationally invariant Bell inequalities",
+          "imageUrl": null
+        },
+        {
           "id": "http://link.aps.org/doi/10.1103/26tr-1jdy",
           "author": "Tatsuto Mochizuki, Shota Takahashi, Atsunori Sakurai, and Toshiki Sugimoto",
           "description": "Author(s): Tatsuto Mochizuki, Shota Takahashi, Atsunori Sakurai, and Toshiki Sugimoto\nThe tip of a scanning tunneling microscope drives molecules into highly excited vibrational states with the prospect of controlling chemical reactions at the nanoscale.\n\n[Phys. Rev. Lett. 137, 266202] Published Wed Dec 23, 2026",
@@ -983,26 +1003,6 @@
           "publishedOn": "2026-12-03T10:00:00.000Z",
           "wordCount": null,
           "title": "Nonlocal Energy Transfer Mechanism in Three-Dimensional Quantum Turbulence",
-          "imageUrl": null
-        },
-        {
-          "id": "http://link.aps.org/doi/10.1103/n6lg-xbks",
-          "author": "Thomas Gehrmann, Andreas von Manteuffel, Vasily Sotnikov, and Tong-Zhi Yang",
-          "description": "Author(s): Thomas Gehrmann, Andreas von Manteuffel, Vasily Sotnikov, and Tong-Zhi Yang\nThe splitting functions are universal quantities that govern scale evolution due to collinear emissions. The authors calculate the remaining unknown piece of the quark-to-quark splitting function at four loop order fully analytically. This work opens the door to evaluation of the evolution of parton distribution functions at next-to-next-to-next-to-leading order.\n\n[Phys. Rev. D 114, L111501] Published Thu Dec 03, 2026",
-          "link": "http://link.aps.org/doi/10.1103/n6lg-xbks",
-          "publishedOn": "2026-12-03T10:00:00.000Z",
-          "wordCount": null,
-          "title": "Four-loop quark-to-quark splitting function in QCD",
-          "imageUrl": null
-        },
-        {
-          "id": "http://link.aps.org/doi/10.1103/8z7c-ddxb",
-          "author": "Jiacheng Chen, Lionel Haumesser, Rémi Rouffaud, Eun Bok, Marc Lethiecq, Wenlou Yuan, Oliver B. Wright, and Thibaut Devaux",
-          "description": "Author(s): Jiacheng Chen, Lionel Haumesser, Rémi Rouffaud, Eun Bok, Marc Lethiecq, Wenlou Yuan, Oliver B. Wright, and Thibaut Devaux\nUltrasound is widely used to inspect materials nondestructively, but its ability to resolve fine details is limited by the acoustic wavelength. The authors develop a miniature aluminum meta-atom probe in which concentric grooves direct incoming ultrasound to a narrow central pillar that resonates strongly at its tip. Sound reflected from a nearby object returns along the same path for detection, allowing the probe to image 1-mm details at 500 kHz, roughly twelve times smaller than the wavelength in aluminum. This approach could enable much finer inspection of surfaces and small structures without requiring higher ultrasonic frequencies.\n\n[Phys. Rev. Applied 26, 064011] Published Thu Dec 03, 2026",
-          "link": "http://link.aps.org/doi/10.1103/8z7c-ddxb",
-          "publishedOn": "2026-12-03T10:00:00.000Z",
-          "wordCount": null,
-          "title": "Subwavelength ultrasonic imaging by extraordinary transmission in solids",
           "imageUrl": null
         }
       ]
