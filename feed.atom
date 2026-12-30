@@ -1,10 +1,49 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-    <id>urn:2026-12-29T05:37:59.683Z</id>
+    <id>urn:2026-12-30T04:38:37.021Z</id>
     <title>osmos::feed</title>
-    <updated>2026-12-29T05:37:59.683Z</updated>
+    <updated>2026-12-30T04:38:37.021Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="index.html"/>
+    <entry>
+        <title type="html"><![CDATA[Full-stack analog Gaussian optical quantum computing platform with 101 inputs]]></title>
+        <id>http://link.aps.org/doi/10.1103/mz47-v4fr</id>
+        <link href="http://link.aps.org/doi/10.1103/mz47-v4fr"/>
+        <updated>2026-12-29T10:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Author(s): Shota Yokoyama, Atsushi Sakaguchi, Warit Asavanant, Kan Takase, Yi-Ru Chen, Hironari Nagayoshi, Jun-ichi Yoshikawa, Takahiro Kashiwazaki, Asuka Inoue, Takeshi Umeki, Toshikazu Hashimoto, Takuji Hiraoka, Akira Furusawa, and Hidehiro Yonezawa
+Scaling up optical quantum computers requires both fast photonic hardware and practical software tools for programming circuits. In this study, an analog Gaussian optical quantum computing platform processes 101 input modes at a clock frequency of 100 MHz, using ultrawideband entangled light with a cloud interface and an open-source Python software-development kit. By executing 1,000-step quantum teleportation and programmable routing across 101 modes, the system offers a concrete step toward scalable analog photonic quantum computing.
+
+[Phys. Rev. Applied 26, 064079] Published Tue Dec 29, 2026]]></summary>
+        <author>
+            <name>Shota Yokoyama, Atsushi Sakaguchi, Warit Asavanant, Kan Takase, Yi-Ru Chen, Hironari Nagayoshi, Jun-ichi Yoshikawa, Takahiro Kashiwazaki, Asuka Inoue, Takeshi Umeki, Toshikazu Hashimoto, Takuji Hiraoka, Akira Furusawa, and Hidehiro Yonezawa</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Superconductivity in hyperbolic spaces: Regular hyperbolic lattices and Ginzburg-Landau theory]]></title>
+        <id>http://link.aps.org/doi/10.1103/5glz-t49h</id>
+        <link href="http://link.aps.org/doi/10.1103/5glz-t49h"/>
+        <updated>2026-12-28T10:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Author(s): Vladimir Bashmakov, Askar Iliasov, Tomáš Bzdušek, and Andrey A. Bagrov
+In most materials, the influence of boundaries fades as the system grows, but hyperbolic lattices are an exception. However large they become, a finite fraction of their sites remains on the edge. The authors show here that superconductivity can survive at this edge even above the bulk critical temperature. In particular, pairs of dangling sites give rise to localized zero-energy states, which can raise the mean-field critical temperature fivefold, even though the pairing interaction itself stays the same. Engineering the boundaries of negatively curved lattices may therefore offer a way to enhance superconductivity.
+
+[Phys. Rev. B 114, 314514] Published Mon Dec 28, 2026]]></summary>
+        <author>
+            <name>Vladimir Bashmakov, Askar Iliasov, Tomáš Bzdušek, and Andrey A. Bagrov</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Analytical forces from the Bethe-Salpeter equation for large-scale excited-state relaxation in solids]]></title>
+        <id>http://link.aps.org/doi/10.1103/5pgk-jxxb</id>
+        <link href="http://link.aps.org/doi/10.1103/5pgk-jxxb"/>
+        <updated>2026-12-28T10:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Author(s): Yu Jin, Victor Wen-zhe Yu, Marco Govoni, and Giulia Galli
+How do atoms rearrange when a material absorbs light? Here, the authors develop an efficient approach to computing excited-state forces from the Bethe-Salpeter equation, enabling simulations of materials containing hundreds of atoms. Applying their method to point defects in diamond and two-dimensional hexagonal boron nitride, they reveal how screened electron-hole interactions can qualitatively change the predicted atomic relaxation following optical excitation.
+
+[Phys. Rev. B 114, 365132] Published Mon Dec 28, 2026]]></summary>
+        <author>
+            <name>Yu Jin, Victor Wen-zhe Yu, Marco Govoni, and Giulia Galli</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Magnetic Order, Magnons, and Crystal Fields in van der Waals CeSiI]]></title>
         <id>http://link.aps.org/doi/10.1103/tq6k-wy73</id>
@@ -1269,45 +1308,6 @@ This work develops a multiscale simulation of a full nuclear fusion device, mode
 [PRX Energy 5, 043009] Published Thu Dec 03, 2026]]></summary>
         <author>
             <name>L. Reali, A. K. Gray, M. Boleininger, W. M. E. Ellis, A. Davis, J. Buchanan, and S. L. Dudarev</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Observation of Multipartite Spin Entanglement in a Cuprate Chain]]></title>
-        <id>http://link.aps.org/doi/10.1103/q6gw-zk1k</id>
-        <link href="http://link.aps.org/doi/10.1103/q6gw-zk1k"/>
-        <updated>2026-12-03T10:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Author(s): S. F. R. TenHuisen, Z. Shen, V. Bhartiya, V. Menon, P. Sharma, H. Padma, Z. Guan, W. He, M. K. Lajer, J. Li, D. Banerjee, J. Pelliciari, I. A. Zaliznyak, G. D. Gu, M. D. Lukin, S. Johnston, M. P. M. Dean, V. Bisogni, Y. Wang, and M. Mitrano
-High-resolution resonant inelastic x-ray scattering on Sr2CuO3 reveals multipartite spin entanglement involving at least seven spins at low temperature and at least five spins at 220 K, establishing x-ray spectroscopy as a tool for probing quantum entanglement in solids.
-
-[Phys. Rev. X 16, 041064] Published Thu Dec 03, 2026]]></summary>
-        <author>
-            <name>S. F. R. TenHuisen, Z. Shen, V. Bhartiya, V. Menon, P. Sharma, H. Padma, Z. Guan, W. He, M. K. Lajer, J. Li, D. Banerjee, J. Pelliciari, I. A. Zaliznyak, G. D. Gu, M. D. Lukin, S. Johnston, M. P. M. Dean, V. Bisogni, Y. Wang, and M. Mitrano</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[General conditions for axis dependent conduction polarity]]></title>
-        <id>http://link.aps.org/doi/10.1103/gbwq-wcwy</id>
-        <link href="http://link.aps.org/doi/10.1103/gbwq-wcwy"/>
-        <updated>2026-12-03T10:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Author(s): Poulomi Chakraborty, Brian Skinner, and Penghao Zhu
-Materials with Axis Dependent Conduction Polarity (ADCP) host carriers with different polarities (i.e., electrons or holes) in different directions, and have great potentials for thermoelectric applications. Although these materials have been discovered in experiments, generic quantitative criteria for ADCP materials have been missing. This work derives a set of inequalities, in terms of mobility, density of states and relaxation parameters, which are necessary and sufficient conditions for a material to exhibit ADCP at low temperatures. We also show that single-band materials with Fermi surfaces near saddle-points can exhibit ADCP.
-
-[Phys. Rev. Materials 10, 124601] Published Thu Dec 03, 2026]]></summary>
-        <author>
-            <name>Poulomi Chakraborty, Brian Skinner, and Penghao Zhu</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Minimal Example of Quantum Network Bell Nonlocality]]></title>
-        <id>http://link.aps.org/doi/10.1103/8dj9-xp98</id>
-        <link href="http://link.aps.org/doi/10.1103/8dj9-xp98"/>
-        <updated>2026-12-03T10:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Author(s): Erwan Don, Jessica Bavaresco, Patryk Lipka-Bartosik, Nicolas Gisin, Nicolas Brunner, and Alejandro Pozas-Kerstjens
-Bell nonlocality can be detected by directly probing only three binary variables, unlike standard Bell tests that require measuring four variables to observe quantum correlations.
-
-[Phys. Rev. Lett. 137, 230203] Published Thu Dec 03, 2026]]></summary>
-        <author>
-            <name>Erwan Don, Jessica Bavaresco, Patryk Lipka-Bartosik, Nicolas Gisin, Nicolas Brunner, and Alejandro Pozas-Kerstjens</name>
         </author>
     </entry>
 </feed>
