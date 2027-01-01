@@ -1,10 +1,23 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-    <id>urn:2026-12-31T04:43:57.775Z</id>
+    <id>urn:2027-01-01T04:59:01.352Z</id>
     <title>osmos::feed</title>
-    <updated>2026-12-31T04:43:57.775Z</updated>
+    <updated>2027-01-01T04:59:01.352Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="index.html"/>
+    <entry>
+        <title type="html"><![CDATA[Symmetry-twisted multientropies: Order parameters for two-dimensional symmetry protected topological phases]]></title>
+        <id>http://link.aps.org/doi/10.1103/c4ht-677j</id>
+        <link href="http://link.aps.org/doi/10.1103/c4ht-677j"/>
+        <updated>2026-12-31T10:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Author(s): Ramanjit Sohal, Michael Levin, and Ruben Verresen
+How can one tell whether a wavefunction is in a nontrivial symmetry-protected topological phase (SPT) when, by definition, such states lack local order parameters? Here, the authors resolve this question for two-dimensional bosonic Abelian SPTs by constructing nonlocal order parameters that extract the corresponding topological invariants. These order parameters simultaneously detect symmetry-protected multipartite entanglement and establish that such SPTs can have four or six-party entanglement. These results suggest multipartite entanglement to be a defining feature of SPTs.
+
+[Phys. Rev. B 114, 365142] Published Thu Dec 31, 2026]]></summary>
+        <author>
+            <name>Ramanjit Sohal, Michael Levin, and Ruben Verresen</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Full-stack analog Gaussian optical quantum computing platform with 101 inputs]]></title>
         <id>http://link.aps.org/doi/10.1103/mz47-v4fr</id>
@@ -1295,19 +1308,6 @@ Dynamic crosstalk, which is unwanted interactions driven by control fields, is a
 [Phys. Rev. Applied 26, 064016] Published Fri Dec 04, 2026]]></summary>
         <author>
             <name>Matthias G. Krauss, Luise C. Butzke, and Christiane P. Koch</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Full Tokamak Device Model for Nonlinear Effects of Fusion Neutron Irradiation]]></title>
-        <id>http://link.aps.org/doi/10.1103/k2ht-nnz6</id>
-        <link href="http://link.aps.org/doi/10.1103/k2ht-nnz6"/>
-        <updated>2026-12-03T10:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Author(s): L. Reali, A. K. Gray, M. Boleininger, W. M. E. Ellis, A. Davis, J. Buchanan, and S. L. Dudarev
-This work develops a multiscale simulation of a full nuclear fusion device, modeling neutron generation and transport, materials defect nucleation and evolution, and the mechanical implications for the entire structure.
-
-[PRX Energy 5, 043009] Published Thu Dec 03, 2026]]></summary>
-        <author>
-            <name>L. Reali, A. K. Gray, M. Boleininger, W. M. E. Ellis, A. Davis, J. Buchanan, and S. L. Dudarev</name>
         </author>
     </entry>
 </feed>

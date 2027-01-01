@@ -6,6 +6,16 @@
       "siteUrl": "http://journals.aps.org/",
       "articles": [
         {
+          "id": "http://link.aps.org/doi/10.1103/c4ht-677j",
+          "author": "Ramanjit Sohal, Michael Levin, and Ruben Verresen",
+          "description": "Author(s): Ramanjit Sohal, Michael Levin, and Ruben Verresen\nHow can one tell whether a wavefunction is in a nontrivial symmetry-protected topological phase (SPT) when, by definition, such states lack local order parameters? Here, the authors resolve this question for two-dimensional bosonic Abelian SPTs by constructing nonlocal order parameters that extract the corresponding topological invariants. These order parameters simultaneously detect symmetry-protected multipartite entanglement and establish that such SPTs can have four or six-party entanglement. These results suggest multipartite entanglement to be a defining feature of SPTs.\n\n[Phys. Rev. B 114, 365142] Published Thu Dec 31, 2026",
+          "link": "http://link.aps.org/doi/10.1103/c4ht-677j",
+          "publishedOn": "2026-12-31T10:00:00.000Z",
+          "wordCount": null,
+          "title": "Symmetry-twisted multientropies: Order parameters for two-dimensional symmetry protected topological phases",
+          "imageUrl": null
+        },
+        {
           "id": "http://link.aps.org/doi/10.1103/mz47-v4fr",
           "author": "Shota Yokoyama, Atsushi Sakaguchi, Warit Asavanant, Kan Takase, Yi-Ru Chen, Hironari Nagayoshi, Jun-ichi Yoshikawa, Takahiro Kashiwazaki, Asuka Inoue, Takeshi Umeki, Toshikazu Hashimoto, Takuji Hiraoka, Akira Furusawa, and Hidehiro Yonezawa",
           "description": "Author(s): Shota Yokoyama, Atsushi Sakaguchi, Warit Asavanant, Kan Takase, Yi-Ru Chen, Hironari Nagayoshi, Jun-ichi Yoshikawa, Takahiro Kashiwazaki, Asuka Inoue, Takeshi Umeki, Toshikazu Hashimoto, Takuji Hiraoka, Akira Furusawa, and Hidehiro Yonezawa\nScaling up optical quantum computers requires both fast photonic hardware and practical software tools for programming circuits. In this study, an analog Gaussian optical quantum computing platform processes 101 input modes at a clock frequency of 100 MHz, using ultrawideband entangled light with a cloud interface and an open-source Python software-development kit. By executing 1,000-step quantum teleportation and programmable routing across 101 modes, the system offers a concrete step toward scalable analog photonic quantum computing.\n\n[Phys. Rev. Applied 26, 064079] Published Tue Dec 29, 2026",
@@ -993,16 +1003,6 @@
           "publishedOn": "2026-12-04T10:00:00.000Z",
           "wordCount": null,
           "title": "Mitigating dynamic crosstalk with optimal control",
-          "imageUrl": null
-        },
-        {
-          "id": "http://link.aps.org/doi/10.1103/k2ht-nnz6",
-          "author": "L. Reali, A. K. Gray, M. Boleininger, W. M. E. Ellis, A. Davis, J. Buchanan, and S. L. Dudarev",
-          "description": "Author(s): L. Reali, A. K. Gray, M. Boleininger, W. M. E. Ellis, A. Davis, J. Buchanan, and S. L. Dudarev\nThis work develops a multiscale simulation of a full nuclear fusion device, modeling neutron generation and transport, materials defect nucleation and evolution, and the mechanical implications for the entire structure.\n\n[PRX Energy 5, 043009] Published Thu Dec 03, 2026",
-          "link": "http://link.aps.org/doi/10.1103/k2ht-nnz6",
-          "publishedOn": "2026-12-03T10:00:00.000Z",
-          "wordCount": null,
-          "title": "Full Tokamak Device Model for Nonlinear Effects of Fusion Neutron Irradiation",
           "imageUrl": null
         }
       ]
